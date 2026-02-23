@@ -1,0 +1,12 @@
+# 1. 파이참 및 파이썬 가상환경 설정
+.idea/
+.venv/
+venv/
+__pycache__/
+
+# 2. 테스트 결과 및 스크린샷
+allure-results/
+screenshots/
+
+# 3. 최상단에 있는 개별 Python 실행 파일들 무시
+/*.py
